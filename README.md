@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Abutaleb 👋
+I'm Front-End Developer 
 
-<!--
-**Abutaleb2024/Abutaleb2024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 💻 Specializing in: HTML, CSS, JavaScript, React
+- 🎯 Focus: Building responsive and modern web apps
+- 🚀 Currently improving: React, APIs, UI/UX
+- 📫 Contact me: sayed.abotaleb2020@gmail.com
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- HTML5, CSS3, JavaScript (ES6)
+- React.js, Bootstrap
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+- 🛒 E-commerce Product Page
+- 🌤 Weather App (API)
+- 📝 Todo App
+- 💼 Portfolio Website
